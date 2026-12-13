@@ -1,0 +1,4 @@
+@font-face { font-family: 'Cardo'; src: url('../assets/fonts/cardo-400.woff') format('woff'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cardo'; src: url('../assets/fonts/cardo-400i.woff') format('woff'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'DM Sans'; src: url('../assets/fonts/dmsans-var.woff') format('woff'); font-weight: 100 1000; font-display: swap; }
+@font-face { font-family: 'Gillius Condensed'; src: url('../assets/fonts/gillius-cond.woff') format('woff'); font-weight: 400; font-display: swap; }

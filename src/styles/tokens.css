@@ -1,0 +1,29 @@
+:root {
+  color-scheme: dark;
+
+  --black: #090909;
+  --charcoal: #141312;
+  --brown: #241810;
+  --wood: #493020;
+  --amber: #c47a36;
+  --bronze: #8c603d;
+  --gold: #d2af75;
+  --ivory: #f0e8dc;
+  --ivory-dim: #bdb2a3;
+  --deep-blue: #1d2a48;
+  --error: #e58a6f;
+  --ok: #a9c08a;
+
+  --line: rgba(210, 175, 117, 0.18);
+  --line-strong: rgba(210, 175, 117, 0.42);
+  --glow: 0 0 22px rgba(196, 122, 54, 0.45);
+
+  --serif: 'Cardo', 'Iowan Old Style', Georgia, serif;
+  --sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --compact: 'Gillius Condensed', 'Gill Sans', 'Roboto Condensed', 'Arial Narrow', sans-serif;
+
+  --gutter: clamp(18px, 4.5vw, 64px);
+  --nav-h: 76px;
+  --radius: 3px;
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+}
